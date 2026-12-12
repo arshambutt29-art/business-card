@@ -1,0 +1,25 @@
+body {
+    margin: 20px;
+    font-family: tahoma, sans-serif;
+}
+
+.picture {
+    width: 170px;
+}
+
+.card {
+    margin: 0 auto;
+    width: 400px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    color: #020203;
+    background: #386641;
+    border-bottom: 6px solid #17ce20;
+    border-radius: 30px;
+}
+
+
+
